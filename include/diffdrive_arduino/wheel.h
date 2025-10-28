@@ -17,6 +17,7 @@ class Wheel
     double eff = 0;
     double velSetPt = 0;
     double rads_per_count = 0;
+    bool invert_encoder = false;
 
     Wheel() = default;
 
@@ -25,7 +26,6 @@ class Wheel
     void setup(const std::string &wheel_name, int counts_per_rev);
 
     double calcEncAngle();
-
 
 
 };
